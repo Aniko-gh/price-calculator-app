@@ -1,0 +1,12 @@
+Åldersgränsen var fel i koden. Kategorin barn ska vara mellan 0 och 12 år, men koden kontrollerade mellan 0 och 13 (if age <= 13:). Jag ändrade koden till if age < 13:. Även i testfilen behövde vissa åldersgränser (markerade med *) justeras för att uträkningen ska returnera rätt biljettpris.
+        (0, 50),
+        (12, 50)*,
+        (13, 100)*,
+        (30, 100),
+        (40, 100),
+        (50, 100),
+        (64, 100)*,
+        (65, 80),
+        (70, 80),
+        (80, 80),
+        (90, 80),
